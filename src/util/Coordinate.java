@@ -19,6 +19,9 @@ public class Coordinate {
 		return Math.abs(x - other.x) + Math.abs(y - other.y);
 	}
 	
+	public Coordinate negated() {
+		return new Coordinate(-x, -y);
+	}
 	@Override
 	public boolean equals(Object o) {
 		if(o instanceof Coordinate) {
